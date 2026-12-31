@@ -22,11 +22,10 @@ Antes, el servidor debe estar en Railway con HTTPS: Android bloquea `http://` en
 cd movil
 npm install -g eas-cli
 eas login
-eas init                       # crea el proyecto y muestra su identificador
 ```
 
-1. En `eas.json`, reemplace `https://REEMPLACE-CON-SU-DOMINIO.up.railway.app/api` por su dirección, en los tres perfiles.
-2. Registre el identificador que dio `eas init`: `eas env:create --name EAS_PROJECT_ID --value <identificador> --visibility plaintext --environment preview --environment production --environment development`.
+1. La dirección del servidor está en `eas.json`, en los tres perfiles. Si cambia de dominio, actualícela ahí y vuelva a compilar.
+2. El proyecto de expo.dev ya está enlazado en `app.config.ts`. Para usar otra cuenta: `eas init` y cambie ahí el identificador que muestra.
 3. `npm run build:android`. Al terminar, expo.dev da un enlace para descargar el APK.
 
 ### En su computadora

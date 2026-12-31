@@ -10,7 +10,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://REEMPLACE-CON-SU-DOMINIO.up.railway.app/api"
+        "EXPO_PUBLIC_API_URL": "https://benehor-production.up.railway.app/api"
       }
     },
     "preview": {
@@ -20,7 +20,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://REEMPLACE-CON-SU-DOMINIO.up.railway.app/api"
+        "EXPO_PUBLIC_API_URL": "https://benehor-production.up.railway.app/api"
       }
     },
     "production": {
@@ -29,7 +29,7 @@
         "buildType": "app-bundle"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://REEMPLACE-CON-SU-DOMINIO.up.railway.app/api"
+        "EXPO_PUBLIC_API_URL": "https://benehor-production.up.railway.app/api"
       }
     }
   },
