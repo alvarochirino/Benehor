@@ -10,3 +10,5 @@ android/
 ios/
 # Firebase (Android): se carga en EAS como variable de tipo archivo GOOGLE_SERVICES_JSON
 google-services.json
+# Clave privada de Firebase (cuenta de servicio): nunca se sube al repositorio
+*firebase-adminsdk*.json
