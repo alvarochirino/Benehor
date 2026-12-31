@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "1. Base de datos: levantar con Docker", "type": "shell", "command": "docker compose up -d db", "problemMatcher": [] },
+    { "label": "2. Preparar: instalar, migrar y cargar datos de prueba", "type": "shell", "command": "npm run preparar", "problemMatcher": [] },
+    { "label": "3. Servidor y web (http://localhost:3000)", "type": "shell", "command": "npm run dev", "isBackground": true, "problemMatcher": [] },
+    { "label": "4. App móvil: instalar", "type": "shell", "command": "npm run movil:instalar", "problemMatcher": [] },
+    { "label": "5. App móvil: iniciar Expo", "type": "shell", "command": "npm run movil", "isBackground": true, "problemMatcher": [] },
+    { "label": "App móvil: compilar APK en expo.dev", "type": "shell", "command": "npm --prefix movil run build:android", "problemMatcher": [] },
+    { "label": "Base de datos: volver a los datos de prueba (borra todo)", "type": "shell", "command": "npm run db:reiniciar", "problemMatcher": [] },
+    { "label": "Pruebas del servidor", "type": "shell", "command": "npm test", "group": "test", "problemMatcher": [] }
+  ]
+}

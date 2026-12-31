@@ -1,0 +1,1275 @@
+{
+ "meta": {
+  "nombre": "Benehor · Paraíso Escondido",
+  "lugar": "Sarteneja, Distrito de Corozal, Belice",
+  "ha": 79.025,
+  "ac": 195.27,
+  "corte": "2026-12-28",
+  "tipo_cambio": 2.0,
+  "titular": "Belcor Industrial Limited",
+  "titulo": "Land Certificate 5947/2005 (1-ago-2005)",
+  "parcelas": [
+   {
+    "n": "170",
+    "ha": 30.41
+   },
+   {
+    "n": "171",
+    "ha": 48.615
+   }
+  ],
+  "drive": "https://drive.google.com/drive/folders/142Dh-OE50Hn3u5JBc8eKz5m4UmC4uIqG",
+  "docs": {
+   "rev2": "https://drive.google.com/file/d/1DPS6fqvjLdwQt81Vpw85iLk6mWxMl0vw/view",
+   "modelo": "https://drive.google.com/file/d/1pV7CY3gX4F8PVtPYyAivMkZK57HzfR2R/view",
+   "fase1": "https://claude.ai/artifact/LjnSLKyR7Cud2mHfQ5x8fD",
+   "fideicomiso": "https://claude.ai/artifact/VUj2CiY4ykVUmAjBn7rP3L",
+   "capacidad": "https://claude.ai/artifact/A3VeAKwch41P4e1hiRtsuK"
+  }
+ },
+ "sectores": [
+  {
+   "id": "S1",
+   "n": "Hotelería",
+   "en": "Hospitality",
+   "u": 3,
+   "ac": 30.65,
+   "por": "Franquicia",
+   "color": "#c77bdc",
+   "pft": null,
+   "uso": "Hoteles con playa privada"
+  },
+  {
+   "id": "S2",
+   "n": "Apartamentos en renta",
+   "en": "Apartment rental",
+   "u": 44,
+   "ac": 13.61,
+   "por": "Franquicia",
+   "color": "#b09a5b",
+   "pft": 7.47,
+   "uso": "Renta turística en tres islas"
+  },
+  {
+   "id": "S3",
+   "n": "Villas de lujo",
+   "en": "Luxury house",
+   "u": 80,
+   "ac": 26.7,
+   "por": "Benehor",
+   "color": "#f2c14e",
+   "pft": 7.47,
+   "uso": "Villas frente a canal con muelle privado"
+  },
+  {
+   "id": "S4",
+   "n": "Lotes urbanos",
+   "en": "Urban lots",
+   "u": 38,
+   "ac": 9.92,
+   "por": "Benehor",
+   "color": "#8fb0b8",
+   "pft": 3.64,
+   "uso": "Residencia estándar o autoconstrucción"
+  },
+  {
+   "id": "S5",
+   "n": "Residencia senior",
+   "en": "Retirement",
+   "u": 1,
+   "ac": 12.25,
+   "por": "Franquicia",
+   "color": "#2f7a57",
+   "pft": null,
+   "uso": "Vivienda asistida, salud y rejuvenecimiento"
+  },
+  {
+   "id": "S6",
+   "n": "Comercial",
+   "en": "Commercial area",
+   "u": 13,
+   "ac": 8.41,
+   "por": "Franquicia",
+   "color": "#e8665a",
+   "pft": 5.46,
+   "uso": "Bulevar, centro comercial y cultural"
+  },
+  {
+   "id": "S7",
+   "n": "Hangares",
+   "en": "Hangars",
+   "u": 29,
+   "ac": 12.0,
+   "por": "Benehor",
+   "color": "#7c838a",
+   "pft": 5.17,
+   "uso": "Lotes de hangar servidos"
+  },
+  {
+   "id": "S8",
+   "n": "Áreas verdes",
+   "en": "Green areas",
+   "u": 9,
+   "ac": 23.71,
+   "por": "Benehor",
+   "color": "#7fbf5f",
+   "pft": null,
+   "uso": "Protección ecológica y espacio abierto"
+  }
+ ],
+ "grupos": {
+  "A": "Sitio y estudios",
+  "B": "Tierras, canales, playa y marina",
+  "C": "Vías, drenaje y espacio público",
+  "D": "Agua y saneamiento",
+  "E": "Energía y telecomunicaciones",
+  "F": "Vivienda",
+  "G": "Aeródromo y aviación",
+  "H": "Paisaje y amenidades",
+  "I": "Ambiental, social y personal",
+  "J": "Blandos, contingencias y reservas"
+ },
+ "modelos": [
+  {
+   "n": "Diamante",
+   "ft": 4004,
+   "cub": 2174,
+   "c": 500000,
+   "p": "Villa frente a canal"
+  },
+  {
+   "n": "Cobalto",
+   "ft": 4047,
+   "cub": 2153,
+   "c": 506000,
+   "p": "Villa frente a canal"
+  },
+  {
+   "n": "Zafiro",
+   "ft": 3178,
+   "cub": 1869,
+   "c": 397000,
+   "p": "Villa frente a canal"
+  },
+  {
+   "n": "Jade",
+   "ft": 2708,
+   "cub": 1584,
+   "c": 339000,
+   "p": "Villa o residencia grande"
+  },
+  {
+   "n": "Estándar",
+   "ft": 1800,
+   "cub": null,
+   "c": 162000,
+   "p": "Lote urbano"
+  }
+ ],
+ "precios": {
+  "villa": 682273,
+  "residencia": 313307,
+  "nota": "Lista de precios 2021 del brochure; se debe re-basar con estudio de mercado"
+ },
+ "tramos": [
+  {
+   "n": "Tramo 1",
+   "c": 87582973,
+   "jy": 1647,
+   "h": "24 villas + 20 residencias",
+   "s": "Habilitación, aeródromo a 5.000 ft, servicios módulo 1 y primeras 44 viviendas"
+  },
+  {
+   "n": "Tramo 2",
+   "c": 54849942,
+   "jy": 1032,
+   "h": "30 villas + 40 residencias",
+   "s": "Resto de canales y playas, módulo 2, FBO, hangares"
+  },
+  {
+   "n": "Tramo 3",
+   "c": 34502383,
+   "jy": 649,
+   "h": "26 villas + 60 residencias",
+   "s": "Viviendas finales, 80 lotes servidos, amenidades"
+  }
+ ],
+ "esc": [
+  {
+   "n": "Conservador",
+   "villas": 57,
+   "res": 86,
+   "llaves": 539,
+   "cap": 148579083,
+   "jy": 5763,
+   "fte": 914,
+   "tot": 1782
+  },
+  {
+   "n": "Base",
+   "villas": 80,
+   "res": 120,
+   "llaves": 750,
+   "cap": 176935298,
+   "jy": 7485,
+   "fte": 1243,
+   "tot": 2859
+  },
+  {
+   "n": "Alto",
+   "villas": 107,
+   "res": 160,
+   "llaves": 1004,
+   "cap": 209165507,
+   "jy": 9521,
+   "fte": 1628,
+   "tot": 4396
+  }
+ ],
+ "franq": [
+  {
+   "n": "Hotel 1 · insignia frente a playa",
+   "q": "250 llaves",
+   "c": 70.9,
+   "fte": 212.5
+  },
+  {
+   "n": "Hotel 2 · marina",
+   "q": "180 llaves",
+   "c": 44.9,
+   "fte": 126
+  },
+  {
+   "n": "Hotel 3 · boutique de canal",
+   "q": "120 llaves",
+   "c": 31.8,
+   "fte": 114
+  },
+  {
+   "n": "Hotel 4 · aparthotel",
+   "q": "200 llaves",
+   "c": 39.8,
+   "fte": 70
+  },
+  {
+   "n": "Residencia senior",
+   "q": "180 unidades",
+   "c": 28.4,
+   "fte": 72
+  },
+  {
+   "n": "Centro comercial, retail y restaurantes",
+   "q": "104.124 ft²",
+   "c": 23.7,
+   "fte": 284.4
+  }
+ ],
+ "fte": [
+  [
+   "Servicio doméstico contratado por hogares",
+   77
+  ],
+  [
+   "Aeródromo y aviación privada",
+   81
+  ],
+  [
+   "Condominio: administración, seguridad, jardines, mantenimiento",
+   54
+  ],
+  [
+   "Marina, canales y turismo marino",
+   48
+  ],
+  [
+   "Vías, residuos, monitoreo y paisajismo",
+   43
+  ],
+  [
+   "Gestión, ventas, finanzas y RR. HH.",
+   26
+  ],
+  [
+   "Turismo: guías, excursiones y traslados",
+   18
+  ],
+  [
+   "Servicios: agua, saneamiento, energía",
+   17
+  ]
+ ],
+ "local": [
+  [
+   "Operativo e inicial",
+   795.5,
+   0.82,
+   260.9
+  ],
+  [
+   "Supervisión y técnico",
+   323.2,
+   0.48,
+   62.0
+  ],
+  [
+   "Gerencia y especialista",
+   124.3,
+   0.2,
+   9.9
+  ]
+ ],
+ "capac": [
+  {
+   "n": "Construcción e infraestructura",
+   "m": "Seguridad laboral; albañilería y carpintería; instalaciones de baja tensión, sanitarias y drenaje; maquinaria pesada"
+  },
+  {
+   "n": "Condominio, mar y hospitalidad",
+   "m": "Limpieza y jardines; piscinas y muelles; servicios marinos; atención a huéspedes; administración de pequeños negocios"
+  },
+  {
+   "n": "Aviación y especialidades",
+   "m": "Asistencia en tierra, seguridad en rampa, FBO, combustible, inglés aeronáutico"
+  },
+  {
+   "n": "Economía ambiental y servicios",
+   "m": "Restauración y paisajismo; monitoreo ambiental y de agua; operación solar y de agua; residuos y reciclaje"
+  }
+ ],
+ "f1a": [
+  [
+   "A-01",
+   "Diseño ejecutivo e ingeniería de Fase 1B (≈40% de honorarios)",
+   739000,
+   4,
+   11,
+   "E6",
+   "% de obra dura, Rev. 2"
+  ],
+  [
+   "A-02",
+   "Topografía, geotecnia, batimetría y actualización del EIA",
+   450000,
+   2,
+   7,
+   "E1·E2·E4·E5",
+   "Rev. 2, ítem A"
+  ],
+  [
+   "A-03",
+   "PMO / representante del propietario, 12 meses",
+   360000,
+   1,
+   12,
+   "",
+   "Supuesto: US$ 30.000/mes"
+  ],
+  [
+   "A-04",
+   "Constitución del fideicomiso, legal corporativo y garantías",
+   250000,
+   1,
+   4,
+   "",
+   "Supuesto"
+  ],
+  [
+   "A-05",
+   "Modelo financiero bancable y asesor de estructuración",
+   200000,
+   3,
+   10,
+   "",
+   "Supuesto"
+  ],
+  [
+   "A-06",
+   "Permisos: LUA final P.171, subdivisión P.170, DOE, DCA (≈50%)",
+   192000,
+   1,
+   12,
+   "",
+   "% de obra dura, Rev. 2"
+  ],
+  [
+   "A-07",
+   "Tasación, títulos, re-medición de cantidades y 3 cotizaciones por paquete",
+   150000,
+   1,
+   9,
+   "",
+   "Supuesto"
+  ],
+  [
+   "A-08",
+   "Seguridad y mantenimiento de obras existentes, 12 meses",
+   120000,
+   1,
+   12,
+   "",
+   "Supuesto"
+  ],
+  [
+   "A-09",
+   "Estudio hidrogeológico y de capacidad de BEL",
+   90000,
+   2,
+   6,
+   "E3",
+   "Supuesto"
+  ],
+  [
+   "A-10",
+   "Contingencia 10%",
+   255000,
+   3,
+   12,
+   "",
+   "Política de fondos 8.3"
+  ],
+  [
+   "A-11",
+   "Reserva de intereses (12% anual, 60% de uso medio)",
+   221000,
+   1,
+   12,
+   "",
+   "Supuesto de tasa puente"
+  ],
+  [
+   "A-12",
+   "Comisión de apertura 1,5%",
+   46000,
+   1,
+   1,
+   "",
+   "Supuesto"
+  ],
+  [
+   "A-13",
+   "Villa muestra y lanzamiento de preventas (con primer cierre de acciones, no con deuda)",
+   1078000,
+   5,
+   12,
+   "",
+   "Propuesta Fase 1"
+  ]
+ ],
+ "f1b": [
+  [
+   "A",
+   "Sitio: desbroce de 20 ha",
+   0.16
+  ],
+  [
+   "B",
+   "Tierras, canales y muelles: 30–35% del relleno y excavación; 24 muelles",
+   2.12
+  ],
+  [
+   "C",
+   "Vías y espacio público: 40% de pavimentos, 35% de drenaje, pórtico",
+   2.67
+  ],
+  [
+   "D",
+   "Agua y saneamiento: desalinizadora 300 m³/d, almacenamiento 50%, redes 40%, PTAR 250 m³/d",
+   4.88
+  ],
+  [
+   "E",
+   "Energía, alumbrado y telecom: BEL etapa 1, redes 30%, 400 kWp, respaldo, 40 luminarias, fibra",
+   4.13
+  ],
+  [
+   "F",
+   "Vivienda: 24 villas y 20 residencias",
+   12.96
+  ],
+  [
+   "G",
+   "Aeródromo: mantenimiento y seguridad de la pista existente",
+   0.25
+  ],
+  [
+   "H",
+   "Paisaje y amenidades: 25% del paisajismo, club y piscina etapa 1",
+   1.57
+  ],
+  [
+   "I",
+   "Ambiental, social y temporales: manglar 30%, residuos, capacitación, campamento",
+   3.66
+  ],
+  [
+   "J",
+   "Diseño, ingeniería y permisos (saldo tras 1A)",
+   1.3
+  ],
+  [
+   "J",
+   "PMO, legal, seguros y ventas",
+   2.5
+  ],
+  [
+   "J",
+   "Contingencias (10% + 4,5%)",
+   4.7
+  ],
+  [
+   "J",
+   "Capital de trabajo",
+   0.72
+  ]
+ ],
+ "fuentes": [
+  [
+   "Facilidad de infraestructura (DFI, APP o concesión)",
+   25.44,
+   "10 años con 3 de gracia; barrido de caja"
+  ],
+  [
+   "Crédito constructivo vertical (65% de US$ 17,0 M)",
+   11.06,
+   "Venta de viviendas con precio de liberación"
+  ],
+  [
+   "Ronda de acciones restante (59.220 a US$ 100)",
+   5.92,
+   "Capital; fundadores quedan en 30%"
+  ],
+  [
+   "Depósitos de preventa (22 unidades, 20%)",
+   2.26,
+   "Se aplican al precio de venta"
+  ],
+  [
+   "Primer cierre de acciones (10.780 a US$ 100)",
+   1.08,
+   "Capital"
+  ]
+ ],
+ "paq": [
+  {
+   "id": "P1",
+   "n": "Movimiento de tierras, canales y muelles",
+   "b": 2.28,
+   "m": "Licitación, precio unitario",
+   "l": "Mano de obra; maquinaria regional",
+   "g": "A, B"
+  },
+  {
+   "id": "P2",
+   "n": "Vías, drenaje y espacio público",
+   "b": 2.67,
+   "m": "Licitación, precio unitario",
+   "l": "Alto",
+   "g": "C"
+  },
+  {
+   "id": "P3",
+   "n": "Agua, desalinización y saneamiento",
+   "b": 4.88,
+   "m": "Diseño y construcción con 2 años de operación",
+   "l": "Medio; plantas importadas",
+   "g": "D"
+  },
+  {
+   "id": "P4-P5",
+   "n": "Energía, solar, respaldo, telecom y alumbrado",
+   "b": 4.13,
+   "m": "Diseño y construcción; coordinación con BEL",
+   "l": "Medio",
+   "g": "E",
+   "nota": "P4 y P5 comparten el monto de la categoría E; el desglose sale del BoQ"
+  },
+  {
+   "id": "P6",
+   "n": "Viviendas (lotes de 8–12 unidades)",
+   "b": 12.96,
+   "m": "Suma alzada por lote",
+   "l": "Alto en mano de obra",
+   "g": "F"
+  },
+  {
+   "id": "P7",
+   "n": "Paisaje y amenidades",
+   "b": 1.57,
+   "m": "Licitación",
+   "l": "Alto",
+   "g": "H"
+  },
+  {
+   "id": "P8",
+   "n": "Ambiental, residuos, campamento y temporales",
+   "b": 3.66,
+   "m": "Suma alzada",
+   "l": "Alto",
+   "g": "I"
+  },
+  {
+   "id": "AER",
+   "n": "Aeródromo existente: mantenimiento y seguridad",
+   "b": 0.25,
+   "m": "Contrato de servicio",
+   "l": "Alto",
+   "g": "G"
+  }
+ ],
+ "tdr": [
+  [
+   "E1",
+   "Topografía y batimetría",
+   "LiDAR o GNSS del predio y canal; batimetría de la bahía; cotas de inundación",
+   "Re-medición de cantidades y diseño de canales"
+  ],
+  [
+   "E2",
+   "Geotecnia",
+   "Sondeos en plataformas, canales y pista; aptitud de la caliza como relleno estructural",
+   "Confirma US$ 7–8/m³ y fundaciones"
+  ],
+  [
+   "E3",
+   "Hidrogeología y calidad de agua",
+   "Rendimiento de pozos, intrusión salina, acuífero compartido con Sarteneja",
+   "Dimensiona pozos vs. desalinización"
+  ],
+  [
+   "E4",
+   "Modelo hidrodinámico de canales y costa",
+   "Renovación de agua, erosión de playa, oleaje de huracán",
+   "Condición del DOE y del banco"
+  ],
+  [
+   "E5",
+   "Actualización del EIA y plan de gestión ambiental y social",
+   "Alcance con DOE, Forest Department y SACD; manglar; pesca artesanal",
+   "Permiso ambiental vigente"
+  ],
+  [
+   "E6",
+   "Diseño ejecutivo e ingeniería de Fase 1B",
+   "Urbanismo, vías, drenaje, agua, energía, telecom y viviendas; bill of quantities",
+   "Licitación de P1–P8"
+  ]
+ ],
+ "alert": [
+  [
+   "SPI · desempeño de plazo",
+   "≥ 0,95",
+   "0,90–0,95",
+   "< 0,90: plan de recuperación en 10 días"
+  ],
+  [
+   "CPI · desempeño de costo",
+   "≥ 0,97",
+   "0,93–0,97",
+   "< 0,93: revisión del Comité"
+  ],
+  [
+   "Contingencia vs. avance",
+   "≤ avance físico",
+   "hasta 1,2×",
+   "> 1,2×: congelar cambios"
+  ],
+  [
+   "Holgura de ruta crítica",
+   "> 20 días",
+   "10–20 días",
+   "< 10 días"
+  ],
+  [
+   "Variación de precios",
+   "< 3%",
+   "3–7%",
+   "> 7%: re-cotizar"
+  ],
+  [
+   "No conformidades abiertas",
+   "< 5",
+   "5–10",
+   "> 10 o una crítica"
+  ],
+  [
+   "Contratación local",
+   "≥ meta",
+   "hasta −10 pts",
+   "más de −10 pts"
+  ]
+ ],
+ "ctas": [
+  [
+   "C1",
+   "Recaudo",
+   "Todo ingreso del proyecto",
+   "Traspasos según cascada",
+   "—"
+  ],
+  [
+   "C2",
+   "Crédito puente",
+   "Desembolsos del puente",
+   "Solo usos del Anexo B",
+   "—"
+  ],
+  [
+   "C3",
+   "Construcción Fase 1B",
+   "Créditos de Fase 1 y capital",
+   "Contratistas contra certificado",
+   "—"
+  ],
+  [
+   "C4",
+   "Escrow de preventas",
+   "Depósitos de compradores",
+   "Liberación autorizada o devolución",
+   "100% de depósitos"
+  ],
+  [
+   "C5",
+   "Reserva de servicio de deuda",
+   "Recaudo",
+   "Intereses y capital",
+   "6 meses de servicio"
+  ],
+  [
+   "C6",
+   "Contingencia",
+   "Recaudo y capital",
+   "Cambios aprobados",
+   "10% de la fase activa"
+  ],
+  [
+   "C7",
+   "Operación y mantenimiento",
+   "Cuotas, tarifas, subsidio",
+   "O&M de servicios",
+   "3 meses de presupuesto"
+  ],
+  [
+   "C8",
+   "Salida de socios",
+   "Nuevos inversionistas y nivel 8(a)",
+   "Solo socios salientes",
+   "—"
+  ],
+  [
+   "C9",
+   "Distribuciones",
+   "Remanente del nivel 8",
+   "Socios continuadores e inversionistas",
+   "—"
+  ]
+ ],
+ "casc": [
+  "Impuestos, obligaciones legales y honorarios del fiduciario",
+  "Operación y mantenimiento esencial (C7)",
+  "Intereses y comisiones de la deuda",
+  "Amortización y precios de liberación",
+  "Reposición de la reserva de deuda (C5)",
+  "Obra de la fase activa",
+  "Contingencia (C6) y fase siguiente",
+  "Flujo distribuible: salida de socios (C8) y distribuciones (C9)"
+ ],
+ "pdoc": {
+  "Desembolso de obra": [
+   "Solicitud del contratista",
+   "Certificado del ingeniero independiente",
+   "Curva S y fotos georreferenciadas",
+   "Facturas",
+   "Renuncias a gravámenes de subcontratistas",
+   "Planilla y seguridad social del periodo",
+   "Cumplimiento ambiental del periodo"
+  ],
+  "Estudio o diseño": [
+   "Contrato adjudicado y KYC del receptor",
+   "Factura",
+   "Acta de recepción del entregable firmada por el PMO"
+  ],
+  "Anticipo": [
+   "Contrato adjudicado y KYC del receptor",
+   "Garantía bancaria por el 100% del anticipo",
+   "Plan de amortización"
+  ],
+  "Firma de contrato": [
+   "Acta de adjudicación con matriz de evaluación",
+   "KYC y certificados fiscales",
+   "Garantía de cumplimiento",
+   "Póliza vigente",
+   "Contrato revisado por legal"
+  ],
+  "Liberación de escrow": [
+   "Autorización del banco",
+   "Contrato de compraventa",
+   "Avance de la unidad según cronograma"
+  ],
+  "Distribución a socios": [
+   "Estados financieros",
+   "Prueba DSCR ≥ 1,30×",
+   "Saldos de reservas completos",
+   "Acta del Comité"
+  ]
+ },
+ "om": [
+  [
+   "Agua potable",
+   "Desalinizadora 300 m³/d + pozos; 2 días de reserva",
+   "Continuidad ≥ 99%; pérdidas ≤ 15%"
+  ],
+  [
+   "Saneamiento",
+   "PTAR 250 m³/d; reúso para riego",
+   "Efluente conforme 100%; reúso ≥ 40%"
+  ],
+  [
+   "Energía",
+   "BEL etapa 1; 400 kWp solar con baterías",
+   "Disponibilidad ≥ 99,5% en servicios críticos"
+  ],
+  [
+   "Alumbrado",
+   "≈ 40 luminarias LED",
+   "Operativas ≥ 98%"
+  ],
+  [
+   "Internet y telecom",
+   "Fibra troncal, CCTV",
+   "Disponibilidad ≥ 99,5%; respuesta < 4 h"
+  ],
+  [
+   "Vías y drenaje",
+   "Sector 1, alcantarillas, descargas",
+   "Drenes libres 100% al 1 de junio"
+  ],
+  [
+   "Residuos sólidos",
+   "Planta de residuos y reciclaje",
+   "Desvío de relleno ≥ 40%"
+  ],
+  [
+   "Alimentos",
+   "Red de proveedores locales + Chetumal",
+   "Compra local ≥ 50%"
+  ],
+  [
+   "Canales, muelles y playa",
+   "24 muelles, taludes, frente de playa",
+   "Calidad de agua conforme"
+  ],
+  [
+   "Paisaje",
+   "Club, piscina, manglar",
+   "Plan mensual ≥ 95%"
+  ],
+  [
+   "Seguridad",
+   "Acceso, rondas, CCTV",
+   "Incidentes y tiempo de respuesta"
+  ]
+ ],
+ "kpi": [
+  [
+   "Ocupación",
+   "45–55%",
+   "55–60%",
+   "< 40% dos trimestres: plan de corrección"
+  ],
+  [
+   "Margen GOP / EBITDA",
+   "Positivo entre meses 12 y 18",
+   "25–35%",
+   "< 18% dos años: causal de salida"
+  ],
+  [
+   "RevPAR vs. competencia",
+   "Reporte mensual",
+   "≥ 100% del set",
+   "Componente del incentivo"
+  ],
+  [
+   "Remesa al propietario",
+   "Día 15 de cada mes",
+   "Día 15 de cada mes",
+   "Atraso > 30 días: incumplimiento"
+  ],
+  [
+   "Satisfacción del huésped",
+   "≥ 4,3 / 5",
+   "≥ 4,5 / 5",
+   "Componente del incentivo"
+  ],
+  [
+   "Empleo local",
+   "≥ 70%",
+   "≥ 75%",
+   "Reporte trimestral"
+  ]
+ ],
+ "verif": [
+  {
+   "id": "V01",
+   "g": "G1",
+   "t": "Instrumento de exención fiscal del 100% por 25 años: alcance, condiciones e inicio",
+   "f": "Gobierno de Belice / BELTRAIDE",
+   "r": "Sostiene la base de costos y el caso fiscal; ningún documento lo acredita",
+   "c": "Fiscal"
+  },
+  {
+   "id": "V02",
+   "g": "G1",
+   "t": "Tasación independiente de las Parcelas 170 y 171",
+   "f": "Tasador registrado",
+   "r": "El valor de US$ 7,06 M es interno; define el monto del puente",
+   "c": "Financiero"
+  },
+  {
+   "id": "V03",
+   "g": "G1",
+   "t": "Estudio de títulos y gravámenes",
+   "f": "Abogado en Belice",
+   "r": "Garantía de primer grado",
+   "c": "Legal"
+  },
+  {
+   "id": "V04",
+   "g": "G1",
+   "t": "Cantidades re-medidas de relleno y excavación",
+   "f": "TDR E1–E2",
+   "r": "Las mismas cifras aparecen en m³ y en ft²: diferencia de ≈ 35 veces",
+   "c": "Técnico"
+  },
+  {
+   "id": "V05",
+   "g": "G1",
+   "t": "Aprobación final LUA de la P.171",
+   "f": "Land Utilization Authority",
+   "r": "La aprobación provisional del 20-may-2021 exigía solicitar la final en un año",
+   "c": "Permisos"
+  },
+  {
+   "id": "V06",
+   "g": "G1",
+   "t": "Subdivisión de la P.170",
+   "f": "Land Utilization Authority",
+   "r": "No existe; el programa de viviendas la necesita",
+   "c": "Permisos"
+  },
+  {
+   "id": "V07",
+   "g": "G1",
+   "t": "Autorización ambiental vigente",
+   "f": "Department of the Environment",
+   "r": "La de enero 2021 quedó sujeta a re-evaluación",
+   "c": "Permisos"
+  },
+  {
+   "id": "V08",
+   "g": "G1",
+   "t": "Tres cotizaciones por paquete P1–P8",
+   "f": "Licitación de Fase 1A",
+   "r": "Hoy el 0% del costo está cotizado",
+   "c": "Técnico"
+  },
+  {
+   "id": "V09",
+   "g": "G1",
+   "t": "Precios de venta actuales en el norte de Belice",
+   "f": "Estudio de mercado",
+   "r": "La lista de precios es de 2021",
+   "c": "Comercial"
+  },
+  {
+   "id": "V10",
+   "g": "G1",
+   "t": "Capacidad de BEL en Sarteneja y cotización de conexión",
+   "f": "BEL",
+   "r": "US$ 4,2 M de la inversión total",
+   "c": "Técnico"
+  },
+  {
+   "id": "V11",
+   "g": "G1",
+   "t": "Rendimiento y calidad de pozos",
+   "f": "TDR E3",
+   "r": "Dimensiona la desalinización",
+   "c": "Técnico"
+  },
+  {
+   "id": "V12",
+   "g": "G1",
+   "t": "Modelo financiero mensual con DSCR, aprobado por prestamistas",
+   "f": "Asesor financiero",
+   "r": "Condición de crédito",
+   "c": "Financiero"
+  },
+  {
+   "id": "V13",
+   "g": "G1",
+   "t": "Preventas ≥ 50% del lote financiado con depósito ≥ 20%",
+   "f": "Gerencia comercial",
+   "r": "Condición del crédito vertical",
+   "c": "Comercial"
+  },
+  {
+   "id": "V14",
+   "g": "G1",
+   "t": "Fideicomiso firmado y cuentas abiertas",
+   "f": "Fiduciario",
+   "r": "Los porcentajes de reparto y la jurisdicción están en blanco",
+   "c": "Legal"
+  },
+  {
+   "id": "V15",
+   "g": "G1",
+   "t": "Póliza CAR/EAR con viento y marea",
+   "f": "Aseguradora",
+   "r": "Condición de desembolso",
+   "c": "Financiero"
+  },
+  {
+   "id": "V16",
+   "g": "G1-A",
+   "t": "Posición formal sobre pista, aeronave crítica y modelo comercial",
+   "f": "DCA y Belize Airports Authority",
+   "r": "No hay acuerdo ni licencia en la carpeta",
+   "c": "Permisos"
+  },
+  {
+   "id": "V17",
+   "g": "G1-A",
+   "t": "Longitud real de la pista existente",
+   "f": "Levantamiento",
+   "r": "2.000 ft según el promotor; 2.510 ft (765 m) en el registro público",
+   "c": "Técnico"
+  },
+  {
+   "id": "V18",
+   "g": "G2",
+   "t": "44 viviendas entregadas",
+   "f": "PMO",
+   "r": "Puerta de salida de Fase 1B",
+   "c": "Técnico"
+  },
+  {
+   "id": "V19",
+   "g": "G2",
+   "t": "Servicios de agua, saneamiento y energía en operación",
+   "f": "Operaciones",
+   "r": "Puerta de salida de Fase 1B",
+   "c": "Técnico"
+  },
+  {
+   "id": "V20",
+   "g": "G2",
+   "t": "Pool de renta activo con operador",
+   "f": "Operador hotelero",
+   "r": "Puerta de salida de Fase 1B",
+   "c": "Comercial"
+  },
+  {
+   "id": "V21",
+   "g": "Datos",
+   "t": "Correspondencia entre los 4 lotes marcados «vendido» en la planilla 2021 (P.170: 10, 11, 20, 21) y la numeración 1–208",
+   "f": "Gerencia comercial",
+   "r": "Evita vender dos veces el mismo lote",
+   "c": "Comercial"
+  },
+  {
+   "id": "V22",
+   "g": "Datos",
+   "t": "Superficie hotelera S1: 30,65 ac en el cuadro y 32,65 ac sumando los tres polígonos (2,24 + 27,38 + 3,03)",
+   "f": "ARQPLAN",
+   "r": "Cambia la capacidad admisible de llaves",
+   "c": "Técnico"
+  },
+  {
+   "id": "V23",
+   "g": "Datos",
+   "t": "Retirar de todo material las métricas «rentabilidad 777% / TIR 123%»",
+   "f": "Dirección",
+   "r": "No son defendibles ante un banco",
+   "c": "Financiero"
+  },
+  {
+   "id": "V24",
+   "g": "Datos",
+   "t": "Volumetría hotelera del render (≈ 10 plantas) frente a la baja densidad de Sarteneja (referencia 3 plantas / 45 ft)",
+   "f": "ARQPLAN",
+   "r": "No es compatible con las guías de la CZMAI",
+   "c": "Técnico"
+  }
+ ],
+ "riesgos": [
+  [
+   "R01",
+   "Exención fiscal más estrecha o condicionada",
+   4,
+   5,
+   "Obtener el instrumento antes de desembolsar; correr el presupuesto en banda alta"
+  ],
+  [
+   "R02",
+   "Consentimiento del aeródromo ausente o distinto",
+   4,
+   4,
+   "Vía 1C separada; el Tramo 1 se puede dividir"
+  ],
+  [
+   "R03",
+   "Cantidades de tierras y canales erradas",
+   4,
+   5,
+   "Re-medir antes de adjudicar; ensayo de la caliza"
+  ],
+  [
+   "R04",
+   "Aprobaciones vencidas; P.170 sin subdivisión",
+   5,
+   5,
+   "Revisión legal inmediata y nueva solicitud"
+  ],
+  [
+   "R05",
+   "Ventas más lentas que lo supuesto",
+   4,
+   4,
+   "Tramo 1 se sostiene solo; estudio de mercado en 1A"
+  ],
+  [
+   "R06",
+   "Facilidad de infraestructura no colocable",
+   4,
+   5,
+   "SPV de agua y energía con tarifa; vender lote hotelero; escalonar subestación"
+  ],
+  [
+   "R07",
+   "Tasación inferior a US$ 6,8 M",
+   3,
+   4,
+   "Reducir PMO y diseño al mínimo; más capital en el primer cierre"
+  ],
+  [
+   "R08",
+   "Mano de obra insuficiente",
+   4,
+   3,
+   "Alojamiento, capacitación secuenciada y personal externo calificado"
+  ],
+  [
+   "R09",
+   "Calidad de agua en canales cerrados",
+   3,
+   5,
+   "Modelo hidrodinámico E4 antes del diseño final"
+  ],
+  [
+   "R10",
+   "Huracán durante la obra",
+   3,
+   5,
+   "Póliza con viento y marea; sin obra marina en temporada alta"
+  ],
+  [
+   "R11",
+   "Déficit de O&M con pocas viviendas",
+   4,
+   3,
+   "Subsidio presupuestado en la cuenta C7"
+  ],
+  [
+   "R12",
+   "Ningún operador toma un lote hotelero",
+   3,
+   3,
+   "Convertir en residencial bajo el mismo código de diseño"
+  ]
+ ],
+ "norma": [
+  {
+   "s": "S3",
+   "lote": "10.890 ft²",
+   "fr": "40 ft",
+   "rf": "20 ft",
+   "rl": "10 ft",
+   "alt": "24 ft",
+   "occ": "40%",
+   "fos": "0,9",
+   "piso": "3 ft sobre la vía",
+   "acera": "12 ft",
+   "cierre": "Arbustos y madera",
+   "nota": "Sistema constructivo resistente a huracán categoría 3 (178–209 km/h)",
+   "f": "F3B, junio 2020"
+  },
+  {
+   "s": "S7",
+   "lote": "17.859,60 ft² (planta); 10.890 ft² (tabla)",
+   "fr": "40 ft",
+   "rf": "20 ft",
+   "rl": "10 ft (tabla); 40 ft (planta)",
+   "alt": "24 ft",
+   "occ": "40% (tabla); 70% (planta)",
+   "fos": "0,9",
+   "piso": "3 ft sobre la vía",
+   "acera": "12 ft",
+   "cierre": "Arbustos y madera",
+   "nota": "La lámina se contradice: la tabla repite los valores residenciales y la planta usa 70% y 12.500 ft² construidos",
+   "f": "F7B, junio 2020"
+  }
+ ],
+ "cz": [
+  [
+   "Densidad neta",
+   "20 unidades por acre"
+  ],
+  [
+   "Techo de camas",
+   "120 camas de huésped por acre"
+  ],
+  [
+   "Ocupación máxima del suelo",
+   "50%"
+  ],
+  [
+   "Retiros",
+   "frente 6 ft · lateral 6 ft · fondo 12 ft"
+  ],
+  [
+   "Reserva costera",
+   "66 ft"
+  ],
+  [
+   "Altura de referencia",
+   "3 plantas / 45 ft (prudente; la fija la Central Building Authority)"
+  ]
+ ],
+ "aer": {
+  "ele": "16 ft AMSL · pista 10/28 · IATA SJX / ICAO MZSJ",
+  "actual": [
+   2000,
+   2510
+  ],
+  "meta": 5000,
+  "ancho": 100
+ },
+ "aerfte": 81,
+ "vacias": [
+  "2_AJUSTE DE DISEÑO",
+  "3_DUE DILIGENTE REQUEST LIST",
+  "4_VALUATION OF DEVELOPMENT AND LAND"
+ ],
+ "obra2022": [
+  "Senderos y trabajos de campo",
+  "Apertura de vías y desbroce",
+  "Replanteo topográfico final, área alta",
+  "Conformación de vías",
+  "Relleno de vías en áreas bajas",
+  "Relleno de áreas útiles",
+  "Instalación de pozo de agua",
+  "Instalación de postes de luz",
+  "Construcción de muelle",
+  "Ciclovías"
+ ]
+}

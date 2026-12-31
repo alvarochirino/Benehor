@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.env
+*.log
+# Builds nativos generados por `expo prebuild` (se regeneran)
+android/
+ios/
+# Firebase (Android): se carga en EAS como variable de tipo archivo GOOGLE_SERVICES_JSON
+google-services.json

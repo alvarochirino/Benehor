@@ -1,0 +1,13 @@
+{
+  "files.encoding": "utf8",
+  "editor.tabSize": 2,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascript]": { "editor.formatOnSave": true },
+  "[typescript]": { "editor.formatOnSave": true },
+  "[typescriptreact]": { "editor.formatOnSave": true },
+  "[css]": { "editor.formatOnSave": true },
+  "liveServer.settings.root": "/frontend",
+  "liveServer.settings.port": 5500,
+  "search.exclude": { "**/node_modules": true, "frontend/data": true, "**/package-lock.json": true },
+  "typescript.tsdk": "movil/node_modules/typescript/lib"
+}

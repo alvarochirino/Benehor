@@ -1,0 +1,27 @@
+{
+  "_nota": "Qué datos lee y escribe cada perfil en /api/db. Contratista, socio y propietario además solo ven sus filas (backend/src/servicios/permisos.js). Los pagos se escriben solo por /api/propietario/pagos y /api/pagos. Después de editar: npm run db:sembrar.",
+  "colecciones": {
+    "evidencias": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiscal", "ambiental", "filantropo"], "escritura": ["admin", "operativo", "ambiental"]},
+    "lotes": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiduciario", "fiscal", "comercial", "ambiental", "prop"], "escritura": ["admin", "operativo", "tecnico", "comercial"]},
+    "verif": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiduciario", "fiscal", "ambiental"], "escritura": ["admin", "operativo", "ambiental"]},
+    "movs": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiduciario"], "escritura": ["admin", "operativo"]},
+    "avance": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiduciario", "fiscal", "contratista"], "escritura": ["admin", "operativo", "fiscal", "contratista"]},
+    "cotiza": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiduciario", "fiscal"], "escritura": ["admin", "operativo", "tecnico"]},
+    "reservas": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiduciario", "comercial", "prop"], "escritura": ["admin", "operativo", "comercial"]},
+    "cargos": {"lectura": ["admin", "operativo", "prop"], "escritura": ["admin"]},
+    "pagos": {"lectura": ["admin", "operativo", "prop"], "escritura": []},
+    "solicitudes": {"lectura": ["admin", "operativo", "prop"], "escritura": ["admin", "operativo"]},
+    "avisos": {"lectura": ["admin", "operativo", "prop"], "escritura": ["admin", "operativo"]},
+    "visitas": {"lectura": ["admin", "operativo", "inversor", "comercial", "portero"], "escritura": ["admin", "comercial"]},
+    "desemb": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiduciario"], "escritura": ["admin", "operativo", "fiduciario"]},
+    "salidas": {"lectura": ["admin", "fiduciario", "socio"], "escritura": ["admin", "fiduciario"]},
+    "riesgos": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiduciario", "fiscal", "ambiental"], "escritura": ["admin", "operativo"]},
+    "tareas": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiduciario"], "escritura": ["admin", "operativo"]},
+    "bitacora": {"lectura": ["admin"], "escritura": ["admin", "operativo", "tecnico", "inversor", "fiduciario", "fiscal", "comercial", "ambiental", "filantropo", "contratista", "portero"]},
+    "accesos": {"lectura": ["admin", "operativo", "portero"], "escritura": ["admin", "operativo", "portero"]},
+    "inspec": {"lectura": ["admin", "operativo", "fiscal", "contratista"], "escritura": ["admin", "fiscal", "contratista"]},
+    "empleos": {"lectura": ["admin", "operativo", "inversor", "fiscal", "filantropo", "contratista"], "escritura": ["admin", "fiscal", "contratista"]},
+    "mrv": {"lectura": ["admin", "operativo", "tecnico", "inversor", "fiscal", "filantropo", "ambiental"], "escritura": ["admin", "ambiental"]}
+  },
+  "capacidades": {"admin": ["archivos", "usuarios", "auditoria"], "operativo": ["archivos"], "ambiental": ["archivos"]}
+}

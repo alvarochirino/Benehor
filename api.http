@@ -1,0 +1,43 @@
+### Atlas Benehor · pruebas rápidas de la API (extensión REST Client de VS Code)
+@base = http://localhost:3000/api
+
+### Salud
+GET {{base}}/salud
+
+### Ingresar como administrador
+# @name login
+POST {{base}}/auth/ingresar
+Content-Type: application/json
+
+{ "email": "super@benehor.test", "password": "Benehor2026" }
+
+### Mi perfil y permisos
+GET {{base}}/auth/yo
+Authorization: Bearer {{login.response.body.token}}
+
+### Lotes
+GET {{base}}/db/lotes
+Authorization: Bearer {{login.response.body.token}}
+
+### Registrar un compromiso
+PUT {{base}}/db/movs/MV-ejemplo
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{ "p": "A-01", "t": "comp", "m": 5000, "f": "2027-01-15", "ref": "OC-001" }
+
+### Pagos por validar
+GET {{base}}/db/pagos
+Authorization: Bearer {{login.response.body.token}}
+
+### Validar un pago (cambie el id)
+POST {{base}}/pagos/P1/validar
+Authorization: Bearer {{login.response.body.token}}
+
+### Notificaciones
+GET {{base}}/notificaciones
+Authorization: Bearer {{login.response.body.token}}
+
+### Usuarios (solo super usuario)
+GET {{base}}/usuarios
+Authorization: Bearer {{login.response.body.token}}

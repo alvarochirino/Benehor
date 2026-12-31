@@ -1,0 +1,24 @@
+{
+  "name": "atlas-benehor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma Atlas Benehor — monorepo (frontend, backend, base de datos).",
+  "scripts": {
+    "preparar": "npm --prefix backend install && npm run db:reiniciar",
+    "instalar": "npm --prefix backend install",
+    "dev": "npm --prefix backend run dev",
+    "start": "npm --prefix backend start",
+    "db:migrar": "npm --prefix backend run db:migrar",
+    "db:sembrar": "npm --prefix backend run db:sembrar",
+    "db:reiniciar": "npm --prefix backend run db:reiniciar",
+    "test": "npm --prefix backend test",
+    "estatico": "npx --yes serve frontend -l 5500",
+    "usuario:crear": "npm --prefix backend run usuario:crear --",
+    "movil:instalar": "npm --prefix movil install",
+    "movil": "npm --prefix movil start",
+    "movil:revisar": "npm --prefix movil run typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas Benehor</title>
+<meta name="claude:search" content="Plataforma de gestión de un desarrollo costero en Sarteneja, Belice: plano interactivo de 208 lotes georreferenciados, costos partida por partida, financiamiento por fases, fideicomiso, obra, ventas, servicios, permisos y data room. Se navega por módulos con un menú lateral verde mar y se registran avances, pagos y verificaciones. Es un tablero de control tipo ERP inmobiliario con gemelo digital del plan maestro.">
+<link rel="icon" type="image/png" href="img/icono.png">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06282b">
+<script src="js/nucleo/tema.js"></script>
+<link rel="preload" href="fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="luz" aria-hidden="true"></div>
+<div id="acceso" hidden></div>
+<div id="app">
+  <aside id="rail">
+    <a class="marca" href="#inicio" aria-label="Atlas Benehor, inicio"><img src="img/logo-blanco.png" alt="Benehor, Hidden Paradise, Belize" width="150"></a>
+    <nav id="nav" aria-label="Módulos"></nav>
+    <p class="cred">Plataforma Atlas · estructuración técnica ARQPLAN Internacional</p>
+  </aside>
+  <div id="col">
+    <header id="top">
+      <button id="menu" class="ib" type="button" aria-label="Abrir menú" aria-expanded="false" data-a="menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <button id="busca" type="button" data-a="paleta"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Buscar módulo, lote o partida</span><kbd>Ctrl K</kbd></button>
+      <label class="rolsel">Ver como <select id="rol"></select></label>
+      <button id="modo" type="button" data-a="modo" aria-pressed="false"></button>
+      <button id="tema" class="ic" type="button" data-a="tema"></button>
+      <button id="campana" class="ic" type="button" data-a="bandeja" aria-label="Notificaciones" hidden></button>
+      <span id="sesion"></span>
+    </header>
+    <div id="franja" hidden></div>
+    <main id="main" tabindex="-1"><p class="cargando">Cargando el plano y los costos de Benehor…</p></main>
+  </div>
+  <nav id="dock" aria-label="Accesos rápidos"></nav>
+</div>
+<div id="velo" hidden data-a="menu"></div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<!-- El orden importa: núcleo, módulos y arranque. Un módulo nuevo se agrega con su línea aquí. -->
+<script src="js/nucleo/plataforma.js"></script>
+<script src="js/datos/perfiles.js"></script>
+<script src="js/nucleo/utilidades.js"></script>
+<script src="js/nucleo/base.js"></script>
+<script src="js/nucleo/perfiles.js"></script>
+<script src="js/nucleo/registro.js"></script>
+<script src="js/nucleo/componentes.js"></script>
+<script src="js/nucleo/dialogos.js"></script>
+<script src="js/nucleo/navegacion.js"></script>
+<script src="js/modulos/territorio/lotes.js"></script>
+<script src="js/modulos/territorio/plano.js"></script>
+<script src="js/modulos/territorio/normativa.js"></script>
+<script src="js/modulos/territorio/aereo.js"></script>
+<script src="js/modulos/direccion/inicio.js"></script>
+<script src="js/modulos/direccion/decisiones.js"></script>
+<script src="js/modulos/direccion/galeria.js"></script>
+<script src="js/modulos/direccion/asistente.js"></script>
+<script src="js/modulos/direccion/reportes.js"></script>
+<script src="js/modulos/direccion/usuarios.js"></script>
+<script src="js/modulos/comercial/ventas.js"></script>
+<script src="js/modulos/comercial/alquiler.js"></script>
+<script src="js/modulos/obra/avance.js"></script>
+<script src="js/modulos/obra/tdr.js"></script>
+<script src="js/modulos/obra/dataroom.js"></script>
+<script src="js/modulos/finanzas/costos.js"></script>
+<script src="js/modulos/finanzas/fase1.js"></script>
+<script src="js/modulos/finanzas/poa.js"></script>
+<script src="js/modulos/finanzas/fideicomiso.js"></script>
+<script src="js/modulos/finanzas/socios.js"></script>
+<script src="js/modulos/finanzas/conta.js"></script>
+<script src="js/modulos/servicios/energia.js"></script>
+<script src="js/modulos/servicios/agua.js"></script>
+<script src="js/modulos/servicios/operacion.js"></script>
+<script src="js/modulos/clima/carbono.js"></script>
+<script src="js/modulos/clima/empleo.js"></script>
+<script src="js/modulos/clima/riesgos.js"></script>
+<script src="js/modulos/obra/comunes-campo.js"></script>
+<script src="js/modulos/obra/micontrato.js"></script>
+<script src="js/modulos/obra/planillas.js"></script>
+<script src="js/modulos/obra/fiscal.js"></script>
+<script src="js/modulos/servicios/accesos.js"></script>
+<script src="js/modulos/clima/mrv.js"></script>
+<script src="js/modulos/direccion/residentes.js"></script>
+<script src="js/modulos/propietario/miunidad.js"></script>
+<script src="js/datos/demo.js"></script>
+<script src="js/nucleo/acceso.js"></script>
+<script src="js/nucleo/cuenta.js"></script>
+<script src="js/nucleo/notificaciones.js"></script>
+<script src="js/nucleo/inicio.js"></script>
+</body>
+</html>
